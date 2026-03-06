@@ -1,0 +1,64 @@
+[Onboarding Call Transcript — MOCK]
+Meeting: Clara Onboarding — Comfort Zone HVAC
+Participants: Bharat (Clara), Lisa Chen (Comfort Zone HVAC)
+Duration: ~25 minutes
+
+---
+
+Bharat: Hey Lisa, ready for the onboarding? This is where we make Clara yours.
+
+Lisa: Let's do it. I've already told Sarah about it and she's pumped.
+
+Bharat: Awesome. Let's start with business hours.
+
+Lisa: Monday through Friday, 8:00 AM to 6:00 PM Mountain Time. Saturdays 9 AM to 2 PM — we do run a reduced Saturday schedule during peak seasons, but let's just keep it as a year-round thing for now. Sundays we're closed.
+
+Bharat: Monday through Friday 8 to 6, Saturday 9 to 2, Sunday closed. All Mountain Time. Got it.
+
+Lisa: Oh, and during peak season — basically June through August and November through February — we sometimes extend to 7 PM on weekdays. But let's start with the standard hours and we can adjust later.
+
+Bharat: Makes sense. And your office address?
+
+Lisa: 2750 South Colorado Boulevard, Unit 104, Denver, CO 80222.
+
+Bharat: Great. Full list of services?
+
+Lisa: Alright: residential AC installation, residential furnace installation, commercial rooftop HVAC units, air conditioning repair, furnace and heating repair, heat pump installation and repair, ductwork installation and repair, indoor air quality systems — that includes air purifiers, humidifiers, UV lights. Thermostat installation including smart thermostats. Maintenance tune-ups — we do both AC and heating tune-ups. Emergency HVAC repair. Refrigerant leak detection and repair. Mini-split systems. And boiler repair — we just added that this year, got a guy who specializes in it.
+
+Bharat: Wow, that's a full menu. Now emergencies — what counts?
+
+Lisa: Okay. Complete loss of heating when the outdoor temperature is below 32 degrees Fahrenheit — that's a hard rule. If it's cold and their heat is out, that's an emergency. Complete loss of AC when temperature is above 95 — same idea but for cooling. Any gas smell or suspected gas leak related to a furnace. Carbon monoxide alarm going off that they think is related to their furnace. And any active water leak from an HVAC unit — like a cracked evaporator coil leaking water into their house.
+
+Bharat: Those are very precise definitions. I love it. Now routing for emergencies.
+
+Lisa: First try the on-call tech. Right now that's David Martinez, 720-555-0312. Give it 45 seconds. If David doesn't answer, try me — Lisa — at 720-555-0199. Same thing, 45 seconds. If neither of us answers, take the caller's full info — name, address, phone, what's happening — and tell them someone will call back within 20 minutes. For gas leaks specifically, Clara should ALSO tell the caller to leave the house immediately and call 911. That's critical.
+
+Bharat: Got it on the gas leak safety message. That's important and we'll make it a priority response. David at 720-555-0312, then Lisa at 720-555-0199, 45 seconds each, one attempt each?
+
+Lisa: Correct. One attempt each.
+
+Bharat: Non-emergency during business hours?
+
+Lisa: For new installations and replacements, route to me — I do all the consultations. For repair calls, collect their info and the symptoms — especially what's happening, what system they have, and how old it is — and let them know a dispatcher will call back within an hour. For maintenance appointments and Comfort Club renewals, route to Sarah at extension 201 or her cell 720-555-0456.
+
+Bharat: And after hours non-emergency?
+
+Lisa: Take a message and promise next business day callback by 11 AM. Oh, and if a Comfort Club member calls, flag them. They should hear "I see you're a valued Comfort Club member" or something acknowledging their membership. They pay $19.99 a month for priority service and I want them to feel it.
+
+Bharat: Love it. We'll have Clara check against a VIP list and adjust her greeting. Software — you mentioned you were using something?
+
+Lisa: We use Housecall Pro for scheduling and invoicing. Same rule as always — Clara should NOT schedule anything directly in Housecall Pro. She should collect the info and Sarah or I will create the job. We need to check technician availability and match the right skill set to the job.
+
+Bharat: Understood. No direct scheduling in Housecall Pro. Anything else?
+
+Lisa: Two things. First — pricing. Clara should NEVER give prices, estimates, or even ballpark ranges. Some of our competitors are cheap and if a caller hears "a furnace install starts at $5,000" they might just hang up. We want to get them on a consultation first.
+
+Bharat: No pricing at all. Got it.
+
+Lisa: Second — we do free estimates for installations. Clara can tell callers that. "We offer free in-home estimates for new installations and replacements." That's fine to share.
+
+Bharat: Perfect. Free estimates are okay to mention, but no actual pricing. We'll have Clara configured by tomorrow afternoon.
+
+Lisa: Amazing. Thank you Bharat!
+
+[End of call]

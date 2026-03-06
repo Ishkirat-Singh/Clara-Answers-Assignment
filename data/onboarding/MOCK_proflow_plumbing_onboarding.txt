@@ -1,0 +1,72 @@
+[Onboarding Call Transcript — MOCK]
+Meeting: Clara Onboarding — ProFlow Plumbing & Mechanical
+Participants: Bharat (Clara), James Kowalski (ProFlow Plumbing)
+Duration: ~23 minutes
+
+---
+
+Bharat: James, good to see you again. Let's get Clara dialed in for ProFlow.
+
+James: Yeah man, let's get it done. I had another midnight sewer backup call last night. I need this yesterday.
+
+Bharat: Ha, well, hopefully this is the last weekend of that. Let's start with hours.
+
+James: Monday through Friday, 7:00 AM to 6:00 PM Arizona Time. Now here's the thing about Arizona — we don't do daylight saving time. So it's always Mountain Standard Time, which means part of the year we're the same as Pacific and part of the year same as Mountain.
+
+Bharat: Right, Arizona is America/Phoenix timezone. We'll use that. No DST confusion. Weekends?
+
+James: Saturday and Sunday are officially off. But we want emergency coverage 24/7, including weekends and holidays.
+
+Bharat: Got it. Full emergency coverage around the clock. Office address?
+
+James: 7845 East McDowell Road, Suite 210, Scottsdale, AZ 85257. Technically we're in Scottsdale but we say Phoenix for the brand.
+
+Bharat: Makes sense. Full service list?
+
+James: Residential plumbing repair — faucets, toilets, disposals, all that. Sewer line repair and replacement, we do trenchless too. Water heater installation and repair — tank and tankless. Water line repair and replacement. Slab leak detection and repair — that's a big one in Arizona. Gas line installation and repair. Commercial plumbing. Backflow prevention testing and certification. Drain cleaning and hydro-jetting. Re-piping — whole house copper or PEX re-pipes. Water treatment systems — softeners and filtration. And we just started doing mini-split ACs on the mechanical side, but that's small right now.
+
+Bharat: Solid. Now let's define emergencies for ProFlow.
+
+James: Okay. Number one is any active water leak that cannot be stopped — like a burst pipe or a supply line failure. That's the big one. Number two, sewer backup into the house — raw sewage coming up through drains or toilets. Number three, gas leak — if they smell gas, that's an emergency. Number four, no hot water if they have a gas water heater showing error codes or pilot light issues — actually, scratch that. No hot water isn't really an emergency unless it's a gas issue. Let me restructure. Gas leak is always an emergency. Complete loss of water to the entire house is an emergency. And any situation where there's active water damage happening — like water pouring through a ceiling.
+
+Bharat: So: active uncontrollable water leak, sewer backup, gas leak, complete water loss, active water damage. For gas leaks, should Clara also tell them to leave the house?
+
+James: Yes! Absolutely. If they say they smell gas, Clara should immediately say "For your safety, please leave the house, don't use any switches or open flames, and call 911. Stay on the line and I'll get our emergency plumber dispatched to you right away." Then continue with collecting info.
+
+Bharat: Perfect, gas leak safety protocol first. Emergency routing?
+
+James: First call goes to me, James, at 480-555-0388. Give it 60 seconds because sometimes I'm driving and need a minute to pull over. If I don't answer, try my lead plumber, Marco Reyes, at 480-555-0412. Same, 60 seconds. Then if Marco doesn't answer, try our backup guy Steve at 480-555-0567 — he's a subcontractor but he handles our overflow and emergencies. Give him 45 seconds. If all three of us miss it, take the info and tell the caller someone will call within 15 minutes.
+
+Bharat: Three-level escalation chain — James 60s, Marco 60s, Steve 45s. One attempt each?
+
+James: Yeah, one try per person. Don't loop.
+
+Bharat: Non-emergency business hours?
+
+James: Route everything to Denise. She handles scheduling and dispatch. Her extension is 100. If she's busy, take a message — name, phone, address, and what the plumbing issue is. Tell them Denise will call back within 2 hours. Oh, and make sure Clara asks for the property address, not just their name. We need the service address to dispatch efficiently.
+
+Bharat: Got it — always collect service address. After-hours non-emergency?
+
+James: Message with next business day callback by 10 AM. But here's a special case — if someone calls on Friday evening about a non-emergency, still say next business day, which would be Monday. Don't say "tomorrow" if tomorrow is Saturday.
+
+Bharat: Smart. Clara will be date-aware. Software?
+
+James: We use Jobber — same as a lot of plumbing companies. And the rule is the same — Clara should NOT create jobs in Jobber. Denise needs to review every job before it goes in because she checks tech availability, parts requirements, and whether it's warranty work.
+
+Bharat: No Jobber job creation. Denise controls the schedule. Anything else?
+
+James: Yeah. Two things. First — we offer a senior citizen discount, 10% off for anyone 65 and older. Clara CAN mention that if someone sounds elderly or asks about discounts: "We do offer a 10% senior citizen discount." But no other pricing info.
+
+Bharat: Senior discount mention is okay, no other pricing.
+
+James: Second — if someone calls about a previous job and says they're having the same issue again, Clara should flag that as a potential warranty callback and prioritize it. We guarantee our work for a year and I take those really seriously.
+
+Bharat: Warranty callback flag with priority treatment. Excellent. Anything about the greeting?
+
+James: Business hours: "Thanks for calling ProFlow Plumbing, this is Clara. How can I help you?" After hours: "Thanks for calling ProFlow Plumbing. We're currently closed, but if you have a plumbing emergency — like a burst pipe, sewer backup, or gas leak — please stay on the line and I'll connect you with our on-call plumber right away. For non-emergencies, leave your info and we'll call you back next business day."
+
+Bharat: Those are perfect greetings. We'll have Clara live for testing by Friday.
+
+James: You're a lifesaver. Literally. Thanks Bharat.
+
+[End of call]

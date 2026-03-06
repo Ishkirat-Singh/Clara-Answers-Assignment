@@ -1,0 +1,46 @@
+[Demo Call Transcript — MOCK]
+Meeting: Clara Demo for Comfort Zone HVAC
+Participants: Nick (Clara), Bharat (Clara), Lisa Chen (Comfort Zone HVAC)
+Duration: ~20 minutes
+
+---
+
+Nick: Hey Lisa, thanks for hopping on. I'm Nick from Clara Answers and Bharat's here with me too. We're excited to chat with you.
+
+Lisa: Hey guys. Yeah, I saw your email and thought it sounded interesting. We've been struggling with phones lately.
+
+Bharat: Glad to connect, Lisa. Before we jump in, tell us about Comfort Zone HVAC.
+
+Lisa: Sure. We're based in Denver, Colorado. Been in business about six years. We do residential and light commercial HVAC — installations, repairs, maintenance, the whole nine yards. We've got 8 technicians, two install crews, and me running the office with one other admin, Sarah.
+
+Bharat: That's a good-sized team. What kind of call volume are you seeing?
+
+Lisa: It's seasonal, which is the problem. In summer and winter, we're slammed — probably 60 to 80 calls a day. Spring and fall are slower, maybe 20 to 30. But during peak season, Sarah and I literally cannot answer all the calls. We probably miss 20% of them.
+
+Nick: Twenty percent — that's a lot of potential revenue walking out the door.
+
+Lisa: Tell me about it. And the worst part is emergency calls. Someone's furnace goes out in January when it's negative ten outside, and they can't get through because we're already on the phone with someone scheduling a tune-up. It's terrible.
+
+Bharat: So how do you handle after-hours currently?
+
+Lisa: We have an answering service — Thompson Communications. They're fine, I guess, but they just take messages. They don't know anything about HVAC, so they can't triage at all. They write down "heater not working" and that's it. Is it a no-heat emergency? Is it just a thermostat issue? They have no idea. And we're paying $400 a month for that.
+
+Nick: So you're already spending $400 on a service that doesn't triage. Clara would handle triage, routing, and cost less. Let me show you a quick demo.
+
+[Demo call plays]
+
+Lisa: Oh my God, she actually asked follow-up questions about the symptoms. That's so much better than the answering service. She asked if the thermostat was responding, if there were any unusual sounds — that's stuff Thompson never does.
+
+Bharat: Exactly. Clara can be trained on your specific diagnostic questions, your service categories, everything.
+
+Lisa: What about our maintenance club members? We have about 500 residential customers on our Comfort Club plan. They're supposed to get priority service. Can Clara know that?
+
+Bharat: Absolutely. We can flag priority customers. When they call, Clara can identify them and handle them differently — faster routing, priority messaging, whatever you want.
+
+Lisa: That's amazing. When can we start?
+
+Nick: We'll schedule an onboarding call and have you up and running in a couple days.
+
+Lisa: Perfect. Let's go.
+
+[End of call]

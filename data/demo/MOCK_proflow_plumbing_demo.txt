@@ -1,0 +1,42 @@
+[Demo Call Transcript — MOCK]
+Meeting: Clara Demo for ProFlow Plumbing & Mechanical
+Participants: Nick (Clara), Bharat (Clara), James Kowalski (ProFlow Plumbing)
+Duration: ~19 minutes
+
+---
+
+Nick: James, welcome. I'm Nick and Bharat is with me today. Thanks for making time.
+
+James: Hey fellas. Yeah, my buddy Mitch over at Premier Mechanical told me about you guys. Said Clara was handling his calls and he loved it. So I figured I'd check it out.
+
+Bharat: That's great to hear! Mitch has been one of our favorite clients. Tell us about ProFlow.
+
+James: Yeah so ProFlow Plumbing and Mechanical — we're in Phoenix, Arizona. Been going about 10 years. We do plumbing and some mechanical work. Residential and commercial both, but we lean heavy residential — probably 70% residential, 30% commercial. We've got 12 guys total, five plumbers, two apprentices, three helpers, and then me and my office manager Denise.
+
+Bharat: Good team. What's the call situation like?
+
+James: So Denise handles the phones, scheduling, invoicing, customer follow-ups. She's fantastic but she's one person. During peak season — which in Phoenix is basically year round because things break in the heat — we get 40 to 50 calls a day. Denise can handle maybe 30 before she's drowning. The rest go to voicemail and about half of those people never call back.
+
+Nick: So you're potentially losing 10 to 15 customers a day during peak?
+
+James: When you put it that way, yeah. That's money down the drain, no pun intended. And the worst is weekends. We don't officially work weekends but plumbing emergencies don't care about weekends. Burst pipes, slab leaks, sewer backups — those calls come in Saturday at midnight and I'm the one dealing with them.
+
+Bharat: How do you handle emergencies currently?
+
+James: My cell is on the Google listing as the emergency number. So all after-hours calls ring me directly. I triage it myself — is it really an emergency or can it wait till Monday? If it's real, I call whichever plumber is closest or available and try to dispatch them. It's chaos every time.
+
+Nick: Let me show you how Clara handles this.
+
+[Demo call plays]
+
+James: Alright, that was slick. She asked the right questions — what's the issue, is there active water flow, where is it. That's exactly what I'd ask to determine if it's a real emergency. 
+
+Bharat: And she'd route the emergency call to your on-call person immediately, no need for you to play dispatcher at midnight.
+
+James: That's the dream. Let's get this going. How fast can we start?
+
+Nick: We'll set up the onboarding this week.
+
+James: Let's do it.
+
+[End of call]

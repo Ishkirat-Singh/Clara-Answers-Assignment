@@ -1,0 +1,88 @@
+[Onboarding Call Transcript]
+Meeting: Clara Onboarding — Ben's Electric Solutions Team 
+Participants: Bharat (Clara), Ben Penoyer (Ben's Electric Solutions Team)
+Duration: ~20 minutes
+
+---
+
+Bharat: Hey Ben, thanks for hopping on for the onboarding call. This is where we dial in all the specifics so Clara works exactly how you need her to. Ready to get started?
+
+Ben: Yeah, let's do it. I'm excited to get this going.
+
+Bharat: Great. So first thing — let's confirm your exact business hours. You mentioned Monday through Friday, around 7 to 5 or 6. Can you nail down the exact times for us?
+
+Ben: Sure. So Monday through Friday, 7:00 AM to 5:00 PM Mountain Time. Saturdays I sometimes work but I don't want Clara to treat Saturday as a business day. She should use the after-hours flow on weekends.
+
+Bharat: Got it. Monday through Friday, 7 AM to 5 PM, Mountain Time. Weekends are after-hours. Perfect. And your timezone is Mountain, so that's America/Edmonton?
+
+Ben: Yeah, that's right. We're in Calgary so Mountain Time, America/Edmonton.
+
+Bharat: Perfect. Now let's talk about the greeting. During business hours, how do you want Clara to answer?
+
+Ben: Something like "Thank you for calling Ben's Electric Solutions Team, this is Clara speaking. How can I help you today?" Keep it professional but friendly.
+
+Bharat: Love it. And after hours?
+
+Ben: After hours she should say something like "Thank you for calling Ben's Electric Solutions Team. Our office is currently closed. Our regular hours are Monday through Friday, 7 AM to 5 PM Mountain Time. If this is an electrical emergency, please stay on the line."
+
+Bharat: Nice, that's clear. Now let's define emergencies. What situations should Clara treat as an emergency that needs to reach you right away?
+
+Ben: Okay so the main ones would be: a sparking electrical panel, any situation where there's smoke or fire risk from electrical, someone completely without power especially in winter, exposed or downed wires — basically anything that's a safety hazard or where someone could be in danger. Also if a commercial client has a full power outage that's affecting their business operations.
+
+Bharat: Got it. So sparking panels, fire or smoke risk, complete power outage, exposed wires, and commercial power outages. Anything else?
+
+Ben: Yeah, if water is near electrical — like a flooded basement with the panel down there. That should be an emergency too.
+
+Bharat: Absolutely. Now for emergency routing — when Clara determines it's an emergency, who should she try to reach?
+
+Ben: First try me on my cell, that's 403-870-8494. Let it ring for about 45 seconds. If I don't pick up, try my backup guy Dave at 403-555-0142. Same thing, 45 seconds. If neither of us answers, take the caller's info — name, number, address, and what the emergency is — and tell them someone will call back within 15 minutes.
+
+Bharat: Perfect. So the chain is: you first at 403-870-8494, then Dave at 403-555-0142, each with a 45-second timeout. If both fail, collect info and promise a callback within 15 minutes. How many retry attempts per number?
+
+Ben: Just one try each. If I don't answer in 45 seconds, move to Dave. Don't call me twice.
+
+Bharat: Got it. One attempt each, 45 seconds per attempt.
+
+Bharat: Now for non-emergency calls during business hours — you mentioned before that you'd want Clara to take a message. Can you walk me through exactly how that should work?
+
+Ben: Yeah, so during business hours if it's not an emergency, Clara should get the person's name, their phone number, and a brief description of what they need — like "panel upgrade" or "outlet installation" or whatever. Then tell them I'll call back within the hour if possible, or by end of business day at the latest.
+
+Bharat: Great. And what about after-hours non-emergencies?
+
+Ben: Same thing basically — get their name, number, and what they need. But tell them someone will get back to them the next business day.
+
+Bharat: Makes sense. Now I want to ask about your office address. Do you have a service address you'd like Clara to reference? Even if you work from home, sometimes callers ask.
+
+Ben: Yeah, just use 123 Electrical Avenue, Calgary, AB T2P 1A1. That's not my home address, it's just my registered business address.
+
+Bharat: Got it. And one thing about your services — you mentioned residential, commercial, and service calls. Can you give me the full list of services you offer?
+
+Ben: Sure. We do panel upgrades, electrical inspections, lighting installations — both residential and commercial. Troubleshooting and diagnostics, outlet and switch installations, ceiling fan installations, EV charger installations — that's a growing one. We also do knob-and-tube rewiring for older homes, and emergency electrical repairs. And we do some commercial work like warehouse and office wiring.
+
+Bharat: That's a comprehensive list. Now, do you use any job management software? Like ServiceTrade or Jobber or anything?
+
+Ben: We use Jobber for scheduling and invoicing. One important thing — I don't want Clara to ever try to create or modify jobs in Jobber. That's something I need to do manually because I need to review the scope of work before scheduling anything.
+
+Bharat: Understood. So the constraint is: never create or modify jobs in Jobber. Clara handles the call and collects info, but job creation is manual.
+
+Ben: Exactly.
+
+Bharat: Anything else we should know? Any special call handling rules?
+
+Ben: One thing — if someone calls asking about pricing, Clara should NOT give any quotes or estimates. She should say something like "I'll have Ben review your request and get back to you with a quote." I don't want any pricing discussed on the phone by the AI.
+
+Bharat: Smart. No pricing or quotes — refer all pricing questions to you. Got it.
+
+Ben: Oh, and another thing — if someone mentions they were referred by a previous customer, Clara should make a note of who referred them. I like to thank my referral sources.
+
+Bharat: Love it. We'll add "ask for referral source" as an optional information field. Is there anything else before we wrap up?
+
+Ben: I think that covers it. When will Clara be live?
+
+Bharat: We'll have her configured and ready for testing by tomorrow. I'll send you a test number to call and try it out before we switch over your main line. Sound good?
+
+Ben: Sounds great. Thanks Bharat!
+
+Bharat: Thank you Ben. Talk soon!
+
+[End of call]

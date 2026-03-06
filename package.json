@@ -1,0 +1,23 @@
+{
+    "name": "clara-answers-assignment",
+    "version": "1.0.0",
+    "description": "Zero-Cost Automation Pipeline: Demo Call → Retell Agent Draft → Onboarding Updates → Agent Revision",
+    "main": "scripts/batch_runner.js",
+    "scripts": {
+        "start": "docker compose up -d",
+        "stop": "docker compose down",
+        "batch": "node scripts/batch_runner.js",
+        "dashboard": "npx -y serve dashboard -l 3000",
+        "setup": "docker compose up -d && echo 'n8n is running at http://localhost:5678'"
+    },
+    "keywords": [
+        "clara-answers",
+        "retell-ai",
+        "n8n",
+        "automation"
+    ],
+    "license": "MIT",
+    "dependencies": {
+        "node-fetch": "^3.3.2"
+    }
+}

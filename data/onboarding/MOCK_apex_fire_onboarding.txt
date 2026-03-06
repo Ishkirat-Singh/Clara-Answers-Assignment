@@ -1,0 +1,70 @@
+[Onboarding Call Transcript — MOCK]
+Meeting: Clara Onboarding — Apex Fire Protection
+Participants: Bharat (Clara), Mike Torres (Apex Fire Protection)
+Duration: ~25 minutes
+
+---
+
+Bharat: Hey Mike, thanks for joining for the onboarding. This is where we lock in all the specifics so Clara works exactly how you need. Ready?
+
+Mike: Let's do it. I've been looking forward to this.
+
+Bharat: Great. First — let's confirm your business hours.
+
+Mike: Monday through Friday, 7:00 AM to 5:00 PM Central Time. We're closed on weekends unless there's an emergency.
+
+Bharat: Got it. 7 to 5, Central, Monday through Friday. Now, your office address for caller reference?
+
+Mike: 4820 Industrial Boulevard, Suite 300, Houston, TX 77015.
+
+Bharat: Perfect. Now let's talk services. You mentioned sprinkler installs, inspections, repairs. Can you give me the full list?
+
+Mike: Yeah, here goes: fire sprinkler system installation, fire sprinkler inspections — wet, dry, pre-action, and deluge systems. Sprinkler head replacements, fire pump testing and certification, backflow preventer testing, fire alarm system inspections — we subcontract the actual alarm work but we coordinate it. System modifications and tenant improvements. And we do flow tests and hydrostatic tests. Oh, and fire extinguisher inspections — we added that last year.
+
+Bharat: That's comprehensive. Now, emergencies. What should Clara treat as an emergency?
+
+Mike: Okay, this is important. A broken sprinkler head that's actively spraying water — that's a drop-everything emergency. A fire sprinkler system that's been impaired — like if someone shut a valve and the building has no fire protection — that's an emergency. Any pipe burst in the sprinkler system. And if a fire alarm is going off and they think it's a sprinkler system issue, that's an emergency too.
+
+Bharat: Got it. Actively leaking, impaired systems, pipe bursts, and alarm-related sprinkler issues. Now for routing — when Clara confirms an emergency, who does she call?
+
+Mike: First, try the on-call technician's cell. Here's the thing — it rotates weekly. Can we update the on-call number somehow?
+
+Bharat: Absolutely. We can set up a shared on-call number or you can update it via the dashboard. For now, what's the default?
+
+Mike: Default to me — Mike at 713-555-0198. If I don't answer within 30 seconds, try Frank Delgado, our lead tech, at 713-555-0234. If neither of us answers, take the caller's info and tell them we'll call back within 10 minutes. For real emergencies like active water flow, that 10-minute callback promise is critical.
+
+Bharat: Perfect. Mike first at 713-555-0198, 30-second timeout. Then Frank at 713-555-0234, same timeout. Callback within 10 minutes if both fail. Got it. How many attempts per number?
+
+Mike: Just one each. Don't keep calling me in a loop.
+
+Bharat: One attempt each, 30 seconds. Now — non-emergency calls during business hours?
+
+Mike: For inspections and reporting questions, route to Frank Delgado at extension 102 or his cell. For new project bids and quotes, route to me. For existing service tickets and scheduling, route to Jenny Martinez at extension 101. General inquiries, Jenny handles those too. Clara should collect the caller's name, company, phone number, what building or property they're calling about, and a brief description.
+
+Bharat: Very detailed. I love it. And after hours for non-emergencies?
+
+Mike: Collect their info — name, company, phone, property, issue — and tell them we'll call back next business day by 10 AM. Don't try to route non-emergency calls after hours, just take the message.
+
+Bharat: Smart. Now, you mentioned ServiceTrade. Any integration rules I should know about?
+
+Mike: Yeah. Really important — Clara should NEVER create inspection jobs in ServiceTrade. Those are scheduled in bulk and tied to our annual contracts. If Clara starts creating random inspection entries, it'll mess up our workflow. Service calls are fine — those can be logged. But inspections? Never.
+
+Bharat: Noted. Never create inspection jobs in ServiceTrade. Service calls only.
+
+Mike: Also, one more thing — if someone calls about a deficiency that we've already identified in an inspection report, Clara should pull up... actually, Clara can't access ServiceTrade can she?
+
+Bharat: Not directly right now. But she can note that the caller is asking about an existing deficiency and flag it for Frank to follow up.
+
+Mike: Okay, that works. And one last thing — if a property manager calls and mentions they're with one of our contract accounts — like Greystar or CBRE — Clara should note that specifically and prioritize the call. Those are our VIP accounts.
+
+Bharat: Excellent. VIP flag for contract account callers. Anything about the greeting?
+
+Mike: Yeah, keep it professional. Business hours: "Thank you for calling Apex Fire Protection, this is Clara. How can I help you?" After hours: "Thank you for calling Apex Fire Protection. Our office is currently closed. Our business hours are Monday through Friday, 7 AM to 5 PM Central Time. If this is a fire protection emergency, please stay on the line."
+
+Bharat: Love it. That's everything I need. We'll have Clara configured and ready for testing by end of day tomorrow.
+
+Mike: Fantastic. Can't wait.
+
+Bharat: Thanks Mike!
+
+[End of call]

@@ -1,0 +1,60 @@
+[Onboarding Call Transcript — MOCK]
+Meeting: Clara Onboarding — Guardian Alarm Systems
+Participants: Bharat (Clara), Rachel Kim (Guardian Alarm Systems)
+Duration: ~22 minutes
+
+---
+
+Bharat: Rachel, ready to dive in?
+
+Rachel: Absolutely. I bring my notes.
+
+Bharat: Love it. Let's start with business hours.
+
+Rachel: Office hours are Monday through Friday, 8:30 AM to 5:30 PM Eastern Time. Saturdays 9 AM to 1 PM. Sunday closed. But remember — our monitoring center runs 24/7, and that's a separate thing Clara doesn't need to worry about. Clara is just handling the business line.
+
+Bharat: Understood. Clara handles business calls only, not monitoring. 8:30 to 5:30 weekdays, 9 to 1 Saturday, Eastern. Office address?
+
+Rachel: 1290 Peachtree Street NE, Suite 450, Atlanta, GA 30309.
+
+Bharat: Full service list?
+
+Rachel: Fire alarm system installation and design, fire alarm inspection and testing — annual, semi-annual, and quarterly. Fire alarm system repair and maintenance. Burglar alarm installation — residential and commercial. Burglar alarm monitoring. Access control systems — keycards, fobs, biometric. CCTV and video surveillance installation. Central station monitoring services. System upgrades and retrofits. Code compliance consulting — we help building owners understand NFPA requirements. Emergency pull station testing. And duct smoke detector testing.
+
+Bharat: That's a deep list. Now emergencies.
+
+Rachel: So this is different from most trades. For us, an emergency is not usually "come fix something now." It's more about system impairments. If a fire alarm system is impaired — meaning it's offline or not functioning — that's a life safety issue and it needs immediate response. We have to notify the fire marshal within a certain time frame too. So the emergencies are: fire alarm system down or impaired, sprinkler supervisory alarm showing a system issue — like a valve was closed, any active fire alarm that might indicate a system malfunction rather than an actual fire, and any situation where a building is unprotected because our system failed.
+
+Bharat: Those are life-safety critical. Routing for emergencies?
+
+Rachel: First try our service manager, Carlos Padilla, at 404-555-0167. He manages all field dispatching. Give it 30 seconds. If Carlos doesn't answer, try me at 404-555-0289. If neither of us answers within 30 seconds, this is important — take the caller's info and tell them: "This has been flagged as a priority emergency. Your information is being immediately relayed to our service team and someone will contact you within 15 minutes." No longer promise.
+
+Bharat: Got it. Carlos first, you second, 30 seconds each, one attempt each, 15-minute callback promise.
+
+Rachel: Correct.
+
+Bharat: Non-emergency routing during business hours?
+
+Rachel: Okay, this gets detailed. For existing customer service issues — trouble with their alarm, false alarm questions, panel beeping — route to Tom in our service coordination department at extension 305. For new customer inquiries — someone wants a quote for a new system — route to our sales team. That's extension 201, which rings to both Marcus and Angela. For billing and invoice questions, route to Maria at extension 102. For inspection scheduling, route to Tom as well. And for monitoring questions — like "is my system being monitored?" or "I need to update my emergency contact list" — those go to our monitoring desk at extension 400.
+
+Bharat: Very departmentalized. After-hours non-emergency?
+
+Rachel: Take a message and guarantee next business day callback before noon. Collect: name, company or property name, phone number, their account number if they have it, and what they need.
+
+Bharat: Software?
+
+Rachel: We use a platform called SedonaOffice for our alarm management. It handles our recurring monitoring revenue, service tickets, inspections, everything. Same rule — Clara should NOT create or modify anything in SedonaOffice. She collects the info, we enter it.
+
+Bharat: Understood. No SedonaOffice interactions. Anything else?
+
+Rachel: Yeah, three things. First — if someone calls about a false alarm fine from the city or county, Clara should be sympathetic and route that to Maria immediately during business hours. Those calls tend to be angry callers and they need a human fast. Second — if a fire marshal or AHJ inspector calls, Clara should prioritize them. They're government officials and we can't make them wait. Route them to me directly. Third — Clara should never discuss monitoring fees, contract terms, or cancellation policy. Those conversations need a human.
+
+Bharat: Got it. False alarm fines → Maria urgently. AHJ/fire marshal → Rachel directly. No discussion of contracts, fees, or cancellation.
+
+Rachel: Perfect. When can we go live?
+
+Bharat: We'll have Clara ready for testing day after tomorrow. I'll send you a test number.
+
+Rachel: Great. Thanks Bharat!
+
+[End of call]

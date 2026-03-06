@@ -1,0 +1,42 @@
+[Demo Call Transcript — MOCK]
+Meeting: Clara Demo for Guardian Alarm Systems
+Participants: Nick (Clara), Bharat (Clara), Rachel Kim (Guardian Alarm Systems)
+Duration: ~18 minutes
+
+---
+
+Nick: Rachel, thanks for joining us today. I'm Nick from Clara and Bharat is with me here.
+
+Rachel: Hey guys, great to meet you. I'm excited to see what you have.
+
+Bharat: Likewise! Tell us about Guardian Alarm Systems.
+
+Rachel: So we're a full-service alarm company. We do fire alarms, burglar alarms, access control, and CCTV. We've been in business 18 years now, based in Atlanta, Georgia. Got about 25 employees — that includes our install guys, service techs, monitoring center staff, and office team.
+
+Bharat: That's a well-established operation. With 25 employees and your own monitoring, you must get a lot of calls.
+
+Rachel: We do. Between existing customers calling about system issues, false alarms, monitoring questions, new customer inquiries, and the authority having jurisdiction — that's the fire marshals and inspectors — calling about inspection schedules... it's nonstop. We probably get 100 calls a day on a busy day.
+
+Nick: 100 calls a day. How are you staffed to handle that?
+
+Rachel: We've got two people answering phones — Maria and Tom. But Maria is also our AR person, so she's juggling calls with chasing invoices. And Tom handles monitoring dispatches too, so when there's an actual alarm event, the phones basically go unanswered for 10 minutes while he handles that.
+
+Bharat: So when an actual alarm event hits, your phone lines suffer?
+
+Rachel: Exactly. And Murphy's Law — it seems like every major alarm event happens right when we're getting a flood of calls. Last week we had a fire alarm activation at a hotel, which means Tom is coordinating with the fire department and the property manager, and meanwhile six residential customers are trying to call in about their monthly bills.
+
+Nick: What about after hours?
+
+Rachel: Our monitoring center is 24/7 but that's for alarm events. General business calls after 5 PM go to voicemail. We've been losing potential new customers because of that — people shop around and if they can't reach someone, they move on.
+
+Bharat: Let me show you what Clara can do for you.
+
+[Demo call plays]
+
+Rachel: That was impressive. She was very professional and didn't try to answer questions she shouldn't have. I especially like that she collected all the info cleanly.
+
+Nick: And this would cover your after-hours gap too. We'd do an onboarding to dial in all the details.
+
+Rachel: Sign me up. Let's do the onboarding.
+
+[End of call]

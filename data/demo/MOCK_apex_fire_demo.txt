@@ -1,0 +1,62 @@
+[Demo Call Transcript — MOCK]
+Meeting: Clara Demo for Apex Fire Protection
+Participants: Nick (Clara), Bharat (Clara), Mike Torres (Apex Fire Protection)
+Duration: ~22 minutes
+
+---
+
+Nick: Hey Mike, thanks for taking the time today. I'm Nick from Clara Answers and I've got Bharat with me as well. We're really excited to walk you through what we've built.
+
+Mike: Yeah, thank you for reaching out. I've been hearing a lot about AI lately and figured it was time to see what's out there.
+
+Bharat: Great to meet you, Mike. Before we dive in, could you tell us a bit about your company?
+
+Mike: Sure. Apex Fire Protection — we've been around for about 12 years. Started as just me and a helper, now we've got a team of 15. We do fire sprinkler systems — installations, inspections, repairs, and maintenance. All commercial. We don't really do residential.
+
+Bharat: Twelve years, that's impressive. And 15 people — that's a solid operation. So all commercial fire sprinkler work?
+
+Mike: Yeah, exactly. Mostly commercial buildings, warehouses, some industrial. We do a lot of work with property management companies. We've got about 200 accounts that we do annual inspections for, and then we get service calls on top of that — you know, head replacements, system modifications, flow test issues, things like that.
+
+Nick: That's a lot of recurring work. How are you handling the calls right now?
+
+Mike: Honestly, it's a mess. We've got a girl in the office, Jenny, but she's also doing dispatch, scheduling inspections, and handling all the paperwork. When she's on the phone with one customer, three more calls go to voicemail. And after hours? Forget it. I'm the one getting the calls on my cell. If there's a sprinkler head busted and water is pouring everywhere at 2 AM, that call comes to me.
+
+Bharat: And what happens when those emergency calls come in?
+
+Mike: I answer if I can. If it's a real emergency — like a pipe burst or a system is actively leaking — I'll try to get someone out there. We've got a couple guys who are on a rotating on-call schedule. But coordinating that at 2 AM on my cell is not fun. Half the time I'm scrolling through contacts trying to remember who's on call that week.
+
+Nick: So you've got an on-call rotation but no automated system for routing those calls?
+
+Mike: No, nothing automated. It's all manual. Jenny keeps a list on a whiteboard of who's on call each week and I'm supposed to remember.
+
+Bharat: Got it. And what about during business hours — do calls ever need to go to specific people based on the type of request?
+
+Mike: Yeah, ideally. Like if someone's calling about an inspection report or a deficiency we found, that should go to our inspection team lead, Frank. If it's about a new installation bid, that should come to me. Service calls go to Jenny for dispatch. But right now everything just goes to one line and Jenny tries to sort it out.
+
+Nick: What about your service area? Where are you guys based?
+
+Mike: We're out of Houston, Texas. We cover the whole greater Houston area, out to Katy, Sugar Land, up to The Woodlands. Basically a 60-mile radius from downtown.
+
+Bharat: And are you using any software for job management?
+
+Mike: Yeah, we use ServiceTrade. It's great for our inspection workflow. All our deficiency tracking, reporting, proposals — that all lives in ServiceTrade.
+
+Nick: Perfect. Let's show you what Clara can do. I'm going to put a demo number on screen — go ahead and call it and pretend you're a customer with a leaking sprinkler system.
+
+[Demo call plays — Mike interacts with Clara demo agent]
+
+Mike: Wow, that was actually really smooth. She collected all the info and didn't waste my time with unnecessary questions. I like that.
+
+Bharat: That's exactly what we optimize for — efficient information collection without annoying the caller. Now imagine that running 24/7, handling your after-hours emergencies, routing to whoever is on call.
+
+Mike: Yeah, that'd be a game changer. The after-hours piece alone would save me so much headache. What's the setup process like?
+
+Nick: We'd do an onboarding call where we go deep on your workflows — exact business hours, who handles what, your on-call rotation, emergency definitions, all that. Then we configure Clara specifically for Apex.
+
+Mike: Alright, I'm interested. Let's do it.
+
+Bharat: Awesome. We'll get the onboarding scheduled. Thanks Mike!
+
+Mike: Thank you. Looking forward to it.
+
+[End of call]
