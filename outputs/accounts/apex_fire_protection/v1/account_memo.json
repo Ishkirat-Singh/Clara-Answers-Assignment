@@ -1,0 +1,57 @@
+{
+  "account_id": "apex_fire_protection",
+  "company_name": "Apex Fire Protection",
+  "business_hours": {
+    "days": null,
+    "start": null,
+    "end": null,
+    "timezone": null
+  },
+  "office_address": null,
+  "services_supported": [
+    "fire sprinkler system installations",
+    "fire sprinkler system inspections",
+    "fire sprinkler system repairs",
+    "fire sprinkler system maintenance",
+    "head replacements",
+    "system modifications",
+    "flow test issues"
+  ],
+  "emergency_definition": [
+    "sprinkler head busted and water pouring everywhere",
+    "pipe burst",
+    "system actively leaking"
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "Mike Torres (first point of contact)",
+      "on-call technicians (manual coordination by Mike)"
+    ],
+    "order": "Mike Torres first, then manual outreach to on-call technicians",
+    "fallback": null
+  },
+  "non_emergency_routing_rules": "All calls go to Jenny, who then manually sorts and dispatches them.",
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "failure_message": null
+  },
+  "integration_constraints": [
+    "ServiceTrade (for inspection workflow, deficiency tracking, reporting, proposals)"
+  ],
+  "after_hours_flow_summary": "Mike Torres receives all after-hours calls on his cell. For emergencies, he manually attempts to contact on-call technicians from a rotating schedule, often struggling to remember who is on call.",
+  "office_hours_flow_summary": "Jenny handles all incoming calls, dispatch, scheduling inspections, and paperwork. Calls often go to voicemail when she is busy. She manually sorts and routes calls.",
+  "questions_or_unknowns": [
+    "Exact business hours (days, start, end) are not specified.",
+    "Business hours timezone is not specified.",
+    "Specific office address is not provided.",
+    "Desired automated emergency routing order and fallback rules are not specified.",
+    "Desired non-emergency routing rules (e.g., inspection reports to Frank, new installation bids to Mike) are mentioned but not yet configured as rules.",
+    "Specific on-call rotation schedule details are not provided."
+  ],
+  "notes": "Apex Fire Protection is a commercial fire sprinkler company in Houston. They struggle with call handling, especially after-hours emergencies which go to the owner, Mike. During business hours, Jenny is overwhelmed. They use ServiceTrade. They are looking for automation for call routing and emergency handling.",
+  "_version": "v1",
+  "_pipeline": "demo",
+  "_generated_at": "2026-03-06T11:26:35.053Z",
+  "_source_file": "/data/demo/MOCK_apex_fire_demo.txt"
+}

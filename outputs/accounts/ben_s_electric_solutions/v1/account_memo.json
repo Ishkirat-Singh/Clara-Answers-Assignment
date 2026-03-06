@@ -1,0 +1,66 @@
+{
+  "account_id": "ben_s_electric_solutions",
+  "company_name": "Ben's Electric Solutions",
+  "business_hours": {
+    "days": null,
+    "start": "8am",
+    "end": null,
+    "timezone": null
+  },
+  "office_address": null,
+  "services_supported": [
+    "electrician",
+    "service calls",
+    "small jobs",
+    "odd jobs",
+    "renovations",
+    "troubleshooting",
+    "new custom home projects",
+    "tenant infill",
+    "tenant improvement",
+    "EV chargers",
+    "hot tub hookups",
+    "panel changes",
+    "service maintenance",
+    "outlet replacements",
+    "aluminum wiring mitigation",
+    "fixture replacement",
+    "generator connection/installation",
+    "lighting upgrades"
+  ],
+  "emergency_definition": [
+    "pumps go down",
+    "emergency calls for regular property managers and general contractors"
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "Ben"
+    ],
+    "order": null,
+    "fallback": null
+  },
+  "non_emergency_routing_rules": "Clara answers, takes information, summarizes, and provides notifications (email/text) to Ben or team members. Ben can then assign calls from the dashboard. Clara can screen calls and filter out sales calls. Specific numbers can be configured to bypass screening and ring Ben directly.",
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "failure_message": null
+  },
+  "integration_constraints": [
+    "Jobber (CRM) - integration in process/coming soon",
+    "QuickBooks (accounting) - invoicing through Jobber, Clara can integrate with accounting systems"
+  ],
+  "after_hours_flow_summary": "Clara takes calls 24/7. If Ben is unavailable, calls are taken, and jobs are scheduled for the next business day (e.g., after 8am). During holidays, Clara books appointments for when the office reopens. Emergency calls are routed directly to Ben.",
+  "office_hours_flow_summary": "Clara acts as a receptionist, handling calls, understanding problems, and booking meetings/assessments. It can handle multiple calls simultaneously, speak different languages, and filter out irrelevant calls (e.g., sales). Clara captures call intent, provides email/text summaries, and populates a dashboard for Ben to review and assign jobs. Clara can ask probing questions and perform smart escalations to specific team members based on call type. Clara can suggest appointment times but does not automatically confirm field appointments due to variable job durations.",
+  "questions_or_unknowns": [
+    "Specific days of the week for standard business hours are not explicitly stated.",
+    "Timezone for business hours is not specified.",
+    "Exact office address for Ben's Electric Solutions is not explicitly stated, only a billing address was requested and confirmed off-transcript.",
+    "Details on call transfer rules (timeout, retries, failure message) are not provided.",
+    "Specific order for emergency routing if multiple people are on call is not defined."
+  ],
+  "notes": "Ben's Electric Solutions is an electrical contractor with 30 years of experience, running his own business for 8 years. He's looking to grow, currently has 3 journeymen, 1 apprentice, and uses 2 subcontractors, with a new operations manager/estimator joining. He uses Jobber for CRM and QuickBooks for accounting. He is interested in Clara Answers to handle call volume, screen calls, and manage after-hours inquiries, especially given his current role as the primary call handler and emergency contact. He agreed to a 3-month starter plan for Clara Answers.",
+  "_version": "v1",
+  "_pipeline": "demo",
+  "_generated_at": "2026-03-06T12:03:38.753Z",
+  "_source_file": "/data/demo/ben's_electric_demo_transcript.txt"
+}

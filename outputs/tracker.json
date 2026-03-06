@@ -1,0 +1,18 @@
+{
+  "accounts": {
+    "apex_fire_protection": {
+      "company_name": "Apex Fire Protection",
+      "status": "v2_complete",
+      "v1_generated_at": "2026-03-06T11:26:35.247Z",
+      "v2_generated_at": "2026-03-06T11:29:08.233Z",
+      "total_changes": 18
+    },
+    "ben_s_electric_solutions": {
+      "company_name": "Ben's Electric Solutions",
+      "status": "v2_complete",
+      "v1_generated_at": "2026-03-06T12:03:38.867Z",
+      "v2_generated_at": "2026-03-06T12:05:12.976Z",
+      "total_changes": 19
+    }
+  }
+}

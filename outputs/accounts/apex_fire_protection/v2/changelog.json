@@ -1,0 +1,182 @@
+{
+  "account_id": "apex_fire_protection",
+  "company_name": "Apex Fire Protection",
+  "from_version": "v1",
+  "to_version": "v2",
+  "generated_at": "2026-03-06T11:29:08.126Z",
+  "total_changes": 18,
+  "changes": [
+    {
+      "field": "business_hours.days",
+      "action": "added",
+      "old_value": null,
+      "new_value": "Monday through Friday"
+    },
+    {
+      "field": "business_hours.start",
+      "action": "added",
+      "old_value": null,
+      "new_value": "7:00 AM"
+    },
+    {
+      "field": "business_hours.end",
+      "action": "added",
+      "old_value": null,
+      "new_value": "5:00 PM"
+    },
+    {
+      "field": "business_hours.timezone",
+      "action": "added",
+      "old_value": null,
+      "new_value": "Central Time"
+    },
+    {
+      "field": "office_address",
+      "action": "added",
+      "old_value": null,
+      "new_value": "4820 Industrial Boulevard, Suite 300, Houston, TX 77015"
+    },
+    {
+      "field": "services_supported",
+      "action": "updated",
+      "old_value": [
+        "fire sprinkler system installations",
+        "fire sprinkler system inspections",
+        "fire sprinkler system repairs",
+        "fire sprinkler system maintenance",
+        "head replacements",
+        "system modifications",
+        "flow test issues"
+      ],
+      "new_value": [
+        "fire sprinkler system installation",
+        "fire sprinkler inspections (wet, dry, pre-action, and deluge systems)",
+        "sprinkler head replacements",
+        "fire pump testing and certification",
+        "backflow preventer testing",
+        "fire alarm system inspections (coordination only)",
+        "system modifications and tenant improvements",
+        "flow tests and hydrostatic tests",
+        "fire extinguisher inspections"
+      ]
+    },
+    {
+      "field": "emergency_definition",
+      "action": "updated",
+      "old_value": [
+        "sprinkler head busted and water pouring everywhere",
+        "pipe burst",
+        "system actively leaking"
+      ],
+      "new_value": [
+        "broken sprinkler head actively spraying water",
+        "fire sprinkler system impaired (e.g., valve shut, no fire protection)",
+        "pipe burst in sprinkler system",
+        "fire alarm going off with suspected sprinkler system issue"
+      ]
+    },
+    {
+      "field": "emergency_routing_rules.who_to_call",
+      "action": "updated",
+      "old_value": [
+        "Mike Torres (first point of contact)",
+        "on-call technicians (manual coordination by Mike)"
+      ],
+      "new_value": [
+        "on-call technician (dynamic number)",
+        "Mike Torres (713-555-0198)",
+        "Frank Delgado (713-555-0234)"
+      ]
+    },
+    {
+      "field": "emergency_routing_rules.order",
+      "action": "updated",
+      "old_value": "Mike Torres first, then manual outreach to on-call technicians",
+      "new_value": "On-call technician first, then Mike Torres, then Frank Delgado"
+    },
+    {
+      "field": "emergency_routing_rules.fallback",
+      "action": "added",
+      "old_value": null,
+      "new_value": "Take caller's info and promise a callback within 10 minutes"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "action": "updated",
+      "old_value": "All calls go to Jenny, who then manually sorts and dispatches them.",
+      "new_value": "During business hours: Inspections and reporting questions to Frank Delgado (ext 102 or cell). New project bids and quotes to Mike Torres. Existing service tickets, scheduling, and general inquiries to Jenny Martinez (ext 101). Clara should collect caller's name, company, phone, property, and brief description. After hours: Collect caller's name, company, phone, property, issue, and promise a callback next business day by 10 AM."
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "action": "added",
+      "old_value": null,
+      "new_value": 30
+    },
+    {
+      "field": "call_transfer_rules.retries",
+      "action": "added",
+      "old_value": null,
+      "new_value": 1
+    },
+    {
+      "field": "integration_constraints",
+      "action": "updated",
+      "old_value": [
+        "ServiceTrade (for inspection workflow, deficiency tracking, reporting, proposals)"
+      ],
+      "new_value": [
+        "ServiceTrade (for inspection workflow, deficiency tracking, reporting, proposals)",
+        "Clara must NEVER create inspection jobs in ServiceTrade",
+        "ServiceTrade (service calls can be logged)"
+      ]
+    },
+    {
+      "field": "after_hours_flow_summary",
+      "action": "updated",
+      "old_value": "Mike Torres receives all after-hours calls on his cell. For emergencies, he manually attempts to contact on-call technicians from a rotating schedule, often struggling to remember who is on call.",
+      "new_value": "For emergencies, Clara will automatically route to the on-call technician, then Mike Torres, then Frank Delgado, with a 30-second timeout and one retry per person. If no one answers, Clara will take caller info and promise a 10-minute callback. For non-emergencies, Clara will collect caller details and promise a callback by 10 AM the next business day. After-hours greeting: \"Thank you for calling Apex Fire Protection. Our office is currently closed. Our business hours are Monday through Friday, 7 AM to 5 PM Central Time. If this is a fire protection emergency, please stay on the line.\""
+    },
+    {
+      "field": "office_hours_flow_summary",
+      "action": "updated",
+      "old_value": "Jenny handles all incoming calls, dispatch, scheduling inspections, and paperwork. Calls often go to voicemail when she is busy. She manually sorts and routes calls.",
+      "new_value": "Clara will handle all incoming calls, collecting caller information (name, company, phone, property, description). She will route calls based on type: inspections/reporting to Frank Delgado, new project bids/quotes to Mike Torres, and existing service tickets/scheduling/general inquiries to Jenny Martinez. Office hours greeting: \"Thank you for calling Apex Fire Protection, this is Clara. How can I help you?\""
+    },
+    {
+      "field": "questions_or_unknowns",
+      "action": "updated",
+      "old_value": [
+        "Exact business hours (days, start, end) are not specified.",
+        "Business hours timezone is not specified.",
+        "Specific office address is not provided.",
+        "Desired automated emergency routing order and fallback rules are not specified.",
+        "Desired non-emergency routing rules (e.g., inspection reports to Frank, new installation bids to Mike) are mentioned but not yet configured as rules.",
+        "Specific on-call rotation schedule details are not provided."
+      ],
+      "new_value": [
+        "Specific on-call rotation schedule details are not provided (Clara needs a mechanism to receive the weekly on-call number)."
+      ]
+    },
+    {
+      "field": "notes",
+      "action": "updated",
+      "old_value": "Apex Fire Protection is a commercial fire sprinkler company in Houston. They struggle with call handling, especially after-hours emergencies which go to the owner, Mike. During business hours, Jenny is overwhelmed. They use ServiceTrade. They are looking for automation for call routing and emergency handling.",
+      "new_value": "Apex Fire Protection is a commercial fire sprinkler company in Houston, located at 4820 Industrial Boulevard, Suite 300, Houston, TX 77015. They operate Monday-Friday, 7 AM - 5 PM Central Time. They are implementing Clara to automate call handling, especially for after-hours emergencies and to streamline business hours routing. Key updates include detailed emergency routing (on-call tech -> Mike -> Frank), specific non-emergency routing rules, and a critical constraint that Clara must NEVER create inspection jobs in ServiceTrade. VIP accounts (e.g., Greystar, CBRE) should be noted and prioritized. Standard greeting messages for both business and after-hours have been defined."
+    }
+  ],
+  "llm_summary": [
+    "Business hours (days, start, end, timezone) were explicitly defined as Monday-Friday, 7 AM-5 PM Central Time.",
+    "Office address was provided as 4820 Industrial Boulevard, Suite 300, Houston, TX 77015.",
+    "Services supported list was expanded to include fire pump testing, backflow preventer testing, fire alarm system inspections (coordination), and fire extinguisher inspections, and clarified existing services.",
+    "Emergency definition was updated to include impaired sprinkler systems and fire alarm related sprinkler issues.",
+    "Emergency routing rules were significantly updated: now routes to on-call technician first, then Mike Torres (713-555-0198), then Frank Delgado (713-555-0234).",
+    "Emergency routing fallback was defined: take caller info and promise a 10-minute callback.",
+    "Non-emergency routing rules were detailed for business hours (routing to Frank, Mike, or Jenny based on call type) and after-hours (collect info, promise next-day callback).",
+    "Call transfer timeout was set to 30 seconds and retries to 1 per number.",
+    "A new critical integration constraint was added: Clara must NEVER create inspection jobs in ServiceTrade.",
+    "After-hours flow summary was updated to reflect automated emergency routing, non-emergency message taking, and the specific after-hours greeting.",
+    "Office hours flow summary was updated to reflect automated routing, information collection by Clara, and the specific office hours greeting.",
+    "Several items from 'questions_or_unknowns' were resolved (business hours, address, routing rules). The specific on-call rotation schedule details remain an unknown for Clara's configuration.",
+    "Notes were updated to reflect all the new and detailed information provided during the onboarding call, including VIP account prioritization and greeting messages."
+  ]
+}
