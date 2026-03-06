@@ -65,7 +65,8 @@ function App() {
   }
 
   const categorizeFile = (path, data, newAccounts) => {
-    const match = path.match(/accounts\/([^/]+)\/(v[12])\/(.+\.json)/)
+    // Match the last 3 segments: <accountId>/<v1|v2>/<filename.json>
+    const match = path.match(/([^/\\]+)[/\\](v[12])[/\\]([^/\\]+\.json)$/)
     if (!match) return
 
     const [, accountId, version, filename] = match
